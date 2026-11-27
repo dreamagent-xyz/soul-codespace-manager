@@ -95,7 +95,7 @@ soul-codespace-manager/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/vikrant-project/soul-codespace-manager
+git clone https://github.com/dreamagent-xyz/soul-codespace-manager
 cd soul-codespace-manager
 ```
 
